@@ -25,8 +25,8 @@ Number of Coupling strengths 2
 // Sets coupling vector (J_z, (J_x + J_y)/2 ,(J_x - J_y)/2 ), positive is AFM
 
 // (J_2/J_1)_c = 1/2
-Coupling strength vector 2 0 0 
-Coupling strength vector 1 0 0 
+Coupling strength vector 2 2 0 
+Coupling strength vector 1 1 0 
 
 // First two numbers indicate which spins to connect,
 //third index indicates which coupling we are using
