@@ -1,0 +1,134 @@
+! m= 0 ; q= ( 0 0 0  ) 
+[ 
+energy=     -10.2 
+energy=      -5.8 
+energy=  -4.19921 
+energy=  -3.59834 
+energy=   -1.8874 
+energy=  -1.26556 
+energy= -0.739018 
+energy=  0.156311 
+energy=  0.899291 
+energy=       9.8 
+] 
+! m= 0 ; q= ( 0 1 0  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 2 0  ) 
+[ 
+energy=        -6 
+energy=        -4 
+energy=      -2.7 
+energy=        -2 
+energy=      -0.9 
+energy=         2 
+energy=         4 
+] 
+! m= 0 ; q= ( 0 3 0  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 0 1  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 1 1  ) 
+[ 
+energy=      -5.1 
+energy=      -4.9 
+energy=      -2.9 
+energy=      -1.8 
+energy=      -1.1 
+energy=         0 
+energy=       1.1 
+energy=       4.9 
+] 
+! m= 0 ; q= ( 0 2 1  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 3 1  ) 
+[ 
+energy=      -5.1 
+energy=      -4.9 
+energy=      -2.9 
+energy=      -1.8 
+energy=      -1.1 
+energy=         0 
+energy=       1.1 
+energy=       4.9 
+] 
+! m= 0 ; q= ( 0 0 2  ) 
+[ 
+energy=        -6 
+energy=        -4 
+energy=      -2.7 
+energy=        -2 
+energy=      -0.9 
+energy=         2 
+energy=         4 
+] 
+! m= 0 ; q= ( 0 1 2  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 2 2  ) 
+[ 
+energy=      -8.2 
+energy=        -4 
+energy=      -3.8 
+energy=      -1.8 
+energy=      -0.9 
+energy=       0.9 
+energy=       1.8 
+energy=         2 
+] 
+! m= 0 ; q= ( 0 3 2  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 0 3  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 1 3  ) 
+[ 
+energy=      -5.1 
+energy=      -4.9 
+energy=      -2.9 
+energy=      -1.8 
+energy=      -1.1 
+energy=         0 
+energy=       1.1 
+energy=       4.9 
+] 
+! m= 0 ; q= ( 0 2 3  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 3 3  ) 
+[ 
+energy=      -5.1 
+energy=      -4.9 
+energy=      -2.9 
+energy=      -1.8 
+energy=      -1.1 
+energy=         0 
+energy=       1.1 
+energy=       4.9 
+] 
+q-vector: ( 0, 0, 0, 0)
+Groundstate 
+-0.0279724,-0.314988,15
+0.0131862,0.148487,23
+-0.0279724,-0.314988,27
+0.0186483,0.209992,29
+0.0186483,0.209992,30
+0.0559448,0.629976,43
+-0.0279724,-0.314988,45
+-0.0279724,-0.314988,46
+0.0131864,0.148487,77
+0.0186482,0.209992,78
+0.00932412,0.104996,90
+0.00932412,0.104996,113

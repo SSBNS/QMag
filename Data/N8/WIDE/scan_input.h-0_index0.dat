@@ -1,0 +1,118 @@
+! m= 0 ; q= ( 0 0 0  ) 
+[ 
+energy=       -12 
+energy=        -6 
+energy=        -4 
+energy=        -2 
+energy=         0 
+energy=         2 
+energy=         8 
+] 
+! m= 0 ; q= ( 0 1 0  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 2 0  ) 
+[ 
+energy=        -6 
+energy=        -4 
+energy=        -2 
+energy=         0 
+energy=         2 
+energy=         4 
+] 
+! m= 0 ; q= ( 0 3 0  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 0 1  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 1 1  ) 
+[ 
+energy=        -6 
+energy=        -4 
+energy=        -2 
+energy=         0 
+energy=         2 
+energy=         4 
+] 
+! m= 0 ; q= ( 0 2 1  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 3 1  ) 
+[ 
+energy=        -6 
+energy=        -4 
+energy=        -2 
+energy=         0 
+energy=         2 
+energy=         4 
+] 
+! m= 0 ; q= ( 0 0 2  ) 
+[ 
+energy=        -6 
+energy=        -4 
+energy=        -2 
+energy=         0 
+energy=         2 
+energy=         4 
+] 
+! m= 0 ; q= ( 0 1 2  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 2 2  ) 
+[ 
+energy=       -10 
+energy=        -4 
+energy=        -2 
+energy=         0 
+energy=         2 
+] 
+! m= 0 ; q= ( 0 3 2  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 0 3  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 1 3  ) 
+[ 
+energy=        -6 
+energy=        -4 
+energy=        -2 
+energy=         0 
+energy=         2 
+energy=         4 
+] 
+! m= 0 ; q= ( 0 2 3  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 3 3  ) 
+[ 
+energy=        -6 
+energy=        -4 
+energy=        -2 
+energy=         0 
+energy=         2 
+energy=         4 
+] 
+q-vector: ( 0, 0, 0, 0)
+Groundstate 
+0.227014,-0.220147,15
+-0.107015,0.103778,23
+0.227014,-0.220147,27
+-0.151343,0.146765,29
+-0.151343,0.146765,30
+-0.454028,0.440294,43
+0.227014,-0.220147,45
+0.227014,-0.220147,46
+-0.107015,0.103778,77
+-0.151343,0.146765,78
+-0.0756713,0.0733823,90
+-0.0756713,0.0733823,113
