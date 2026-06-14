@@ -1,0 +1,135 @@
+! m= 0 ; q= ( 0 0 0  ) 
+[ 
+energy=      -9.6 
+energy=      -8.8 
+energy=      -7.2 
+energy=      -4.8 
+energy=      -2.8 
+energy=      -2.4 
+energy=        -2 
+energy=      -1.2 
+energy=         0 
+energy=       2.4 
+energy=      12.8 
+] 
+! m= 0 ; q= ( 0 1 0  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 2 0  ) 
+[ 
+energy=      -7.2 
+energy=        -6 
+energy=        -4 
+energy=      -2.4 
+energy=        -2 
+energy=         2 
+energy=         4 
+] 
+! m= 0 ; q= ( 0 3 0  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 0 1  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 1 1  ) 
+[ 
+energy=      -6.4 
+energy=      -4.8 
+energy=      -4.4 
+energy=      -3.6 
+energy=      -0.4 
+energy=         0 
+energy=       0.4 
+energy=       6.4 
+] 
+! m= 0 ; q= ( 0 2 1  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 3 1  ) 
+[ 
+energy=      -6.4 
+energy=      -4.8 
+energy=      -4.4 
+energy=      -3.6 
+energy=      -0.4 
+energy=         0 
+energy=       0.4 
+energy=       6.4 
+] 
+! m= 0 ; q= ( 0 0 2  ) 
+[ 
+energy=      -7.2 
+energy=        -6 
+energy=        -4 
+energy=      -2.4 
+energy=        -2 
+energy=         2 
+energy=         4 
+] 
+! m= 0 ; q= ( 0 1 2  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 2 2  ) 
+[ 
+energy=      -6.8 
+energy=      -5.2 
+energy=      -4.8 
+energy=        -4 
+energy=      -2.4 
+energy=         2 
+energy=       2.4 
+energy=       4.8 
+] 
+! m= 0 ; q= ( 0 3 2  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 0 3  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 1 3  ) 
+[ 
+energy=      -6.4 
+energy=      -4.8 
+energy=      -4.4 
+energy=      -3.6 
+energy=      -0.4 
+energy=         0 
+energy=       0.4 
+energy=       6.4 
+] 
+! m= 0 ; q= ( 0 2 3  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 3 3  ) 
+[ 
+energy=      -6.4 
+energy=      -4.8 
+energy=      -4.4 
+energy=      -3.6 
+energy=      -0.4 
+energy=         0 
+energy=       0.4 
+energy=       6.4 
+] 
+q-vector: ( 0, 0, 0, 0)
+Groundstate 
+-1.11077e-12,1.37104e-12,15
+0.0984337,0.134494,23
+-1.11065e-12,1.36796e-12,27
+0.139206,0.190203,29
+-0.278412,-0.380406,30
+-5.54501e-13,6.84402e-13,43
+-1.11062e-12,1.36847e-12,45
+-1.11032e-12,1.37082e-12,46
+0.0984337,0.134494,77
+-0.278412,-0.380406,78
+0.278412,0.380406,90
+0.278412,0.380406,113

@@ -59,8 +59,8 @@ Number of Hardcoded symmetries 0
 Number of custom symmetries 3 //Which translation symmetries we have
 
 Custom symmetry  0 1 2 3 4 5 6 7 //Identity
-Custom symmetry  2 4 5 6 3 7 1 0 //Step up
 Custom symmetry  6 7 1 2 0 4 5 3 //Step left
+Custom symmetry  2 4 5 6 3 7 1 0 //Step up
 
 //Parameter to choose which q subspace we expect the groundstate to be in,
 //0 means we have no clue and search for all
