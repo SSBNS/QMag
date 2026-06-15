@@ -17,4 +17,7 @@ Starting diagonalization
   Added symmetry :  2  , round :  6  , state :  1048576  
   Added symmetry :  2  , round :  7  , state :  268435456  
   With M-symmetry 
+  IN FillUniqueObservables
+  
+writing sparse matrix to file: begin  writing sparse matrix to file: end
  
