@@ -7,9 +7,9 @@ Unimode 0
 // What M subspaces to investigate (Here only m = 0 subspace)
 M start 0
 M end 0
-// H start 0
-// H end 10
-// H step 2
+// H start 1
+// H end 2
+// H step 1
 // H-direction vector 1 0 0
 // Setting up the system
 Number of spins 4 
