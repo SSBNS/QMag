@@ -54,4 +54,4 @@ Number of chosen GS q-values 0
 // Translation indices 1 0 0
 Number of Dimensions 2
 Translation indices 1 2
-Qmax translation 1 1 1 //How many extra translations in each direction?
+Qmax translation 1 1 1   //How many extra translations in each direction?
