@@ -25,8 +25,8 @@ Relative position 0 0 0
 
 // Sets coupling vector (J_z, (J_x + J_y)/2 ,(J_x - J_y)/2 ), positive is AFM
 
-Coupling strength vector 0.9032775043542898 0.9032775043542898 0 //Positive is AFM, J1
-Coupling strength vector 0.42905681456828765 0.42905681456828765 0 //J2
+Coupling strength vector 0.7808688094430303 0.7808688094430303 0 //Positive is AFM, J1
+Coupling strength vector 0.6246950475544243 0.6246950475544243 0 //J2
 
 //                  0
 //                  |
