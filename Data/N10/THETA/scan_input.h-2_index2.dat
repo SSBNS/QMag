@@ -1,0 +1,102 @@
+! m= 0 ; q= ( 0 2 0  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 9 0  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 6 1  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 3 2  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 0 3  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 7 3  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 4 4  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 1 5  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 8 5  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 5 6  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 2 7  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 9 7  ) 
+[ 
+energy=  -4.25634 
+energy=  -3.56161 
+energy=  -2.71331 
+energy=  -2.57341 
+energy=  -2.47229 
+energy=  -1.61636 
+energy=  -1.27974 
+energy= -0.892932 
+energy= -0.527745 
+energy= -0.236388 
+energy=  0.340417 
+energy=  0.813571 
+energy=   1.15309 
+energy=   1.81981 
+energy=   1.99007 
+energy=   3.73139 
+] 
+! m= 0 ; q= ( 0 6 8  ) 
+[ 
+energy=  -4.24331 
+energy=  -3.64302 
+energy=  -2.88552 
+energy=  -2.67588 
+energy=  -2.30543 
+energy=  -1.69869 
+energy=  -1.49209 
+energy=  -1.07051 
+energy= -0.547954 
+energy= -0.158816 
+energy=  0.248464 
+energy=  0.647761 
+energy=   1.04532 
+energy=   1.35846 
+energy=   1.82278 
+energy=   2.63345 
+energy=   2.73635 
+] 
+! m= 0 ; q= ( 0 3 9  ) 
+[ 
+energy=  -4.25634 
+energy=  -3.56161 
+energy=  -2.65915 
+energy=  -2.60766 
+energy=  -2.46056 
+energy=  -1.62927 
+energy=  -1.33072 
+energy= -0.645506 
+energy=  -0.27651 
+energy=  0.207702 
+energy=  0.351631 
+energy=   1.01423 
+energy=   1.13896 
+energy=   1.81981 
+energy=   1.99007 
+energy=   3.73139 
+] 

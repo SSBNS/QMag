@@ -1,0 +1,107 @@
+! m= 0 ; q= ( 0 1 0  ) 
+[ 
+energy=  -8.54591 
+energy=  -7.78753 
+energy=  -7.51449 
+energy=  -7.25253 
+energy=  -6.67233 
+energy=  -6.45221 
+energy=  -6.06753 
+energy=  -5.47349 
+energy=  -4.93114 
+energy=  -4.42027 
+energy=  -3.82161 
+energy=  -3.24197 
+energy=  -2.62361 
+energy=  -1.94113 
+energy=  -1.35646 
+energy= -0.666627 
+energy= -0.0367177 
+energy=  0.661401 
+energy=   1.28493 
+energy=   1.90956 
+energy=   2.57752 
+energy=   3.09896 
+energy=   3.58028 
+energy=   4.04197 
+energy=   4.48048 
+energy=   4.80206 
+energy=   5.18885 
+energy=   5.46301 
+energy=    5.7501 
+energy=   5.84676 
+energy=   7.29089 
+] 
+! m= 0 ; q= ( 0 0 2  ) 
+[ 
+energy=  -8.35106 
+energy=  -8.13035 
+energy=  -7.30771 
+energy=  -7.22155 
+energy=  -6.97416 
+energy=  -6.61669 
+energy=  -6.26708 
+energy=  -5.84533 
+energy=  -5.47122 
+energy=  -5.02341 
+energy=  -4.58253 
+energy=  -3.99292 
+energy=  -3.51702 
+energy=  -2.95028 
+energy=  -2.41323 
+energy=  -1.81311 
+energy=  -1.19083 
+energy=  -0.62383 
+energy= -0.0738839 
+energy=  0.489699 
+energy=   1.06187 
+energy=   1.60501 
+energy=   2.16677 
+energy=   2.64954 
+energy=   3.06191 
+energy=   3.50519 
+energy=   3.93663 
+energy=    4.2737 
+energy=   4.55227 
+energy=   4.64736 
+energy=   5.04844 
+energy=   5.27934 
+energy=   6.19226 
+energy=   6.55511 
+] 
+! m= 0 ; q= ( 0 3 3  ) 
+[ 
+energy=  -8.26061 
+energy=  -7.67418 
+energy=  -7.30851 
+energy=  -7.20233 
+energy=  -6.94732 
+energy=  -6.51086 
+energy=  -6.12229 
+energy=   -5.8602 
+energy=  -5.27608 
+energy=  -4.81697 
+energy=  -4.28775 
+energy=  -3.79443 
+energy=  -3.20086 
+energy=  -2.62813 
+energy=   -2.0398 
+energy=   -1.4329 
+energy= -0.794111 
+energy= -0.226606 
+energy=  0.378976 
+energy=  0.978846 
+energy=   1.55801 
+energy=    2.0914 
+energy=   2.63573 
+energy=    3.1559 
+energy=   3.58357 
+energy=   3.93868 
+energy=    4.3017 
+energy=   4.62866 
+energy=   4.88713 
+energy=   5.13226 
+energy=   5.17972 
+energy=    6.2052 
+energy=   6.29214 
+] 

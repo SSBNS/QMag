@@ -1,0 +1,107 @@
+! m= 0 ; q= ( 0 1 0  ) 
+[ 
+energy=  -7.75241 
+energy=  -7.60693 
+energy=  -6.95005 
+energy=  -6.80452 
+energy=  -6.40425 
+energy=  -6.17467 
+energy=  -5.92108 
+energy=  -5.60216 
+energy=  -5.22783 
+energy=  -4.73196 
+energy=  -4.28273 
+energy=  -3.82919 
+energy=  -3.33283 
+energy=  -2.80343 
+energy=  -2.25638 
+energy=  -1.75151 
+energy=  -1.19019 
+energy= -0.605168 
+energy= -0.053414 
+energy=  0.490737 
+energy=    1.0631 
+energy=    1.5866 
+energy=   2.11184 
+energy=   2.63123 
+energy=   3.11635 
+energy=   3.45516 
+energy=   3.97432 
+energy=   4.42223 
+energy=   4.73888 
+energy=   5.11911 
+energy=   5.26716 
+energy=   5.72432 
+energy=   5.76095 
+energy=      6.23 
+energy=    6.6564 
+energy=    8.8752 
+] 
+! m= 0 ; q= ( 0 0 2  ) 
+[ 
+energy=  -9.25588 
+energy=  -7.68165 
+energy=  -7.28097 
+energy=  -6.82849 
+energy=  -6.19222 
+energy=  -5.74703 
+energy=  -4.97093 
+energy=  -4.19295 
+energy=  -3.45371 
+energy=  -2.58985 
+energy=  -1.74809 
+energy= -0.880104 
+energy= -0.00882516 
+energy=  0.784957 
+energy=   1.67323 
+energy=   2.45178 
+energy=   3.10496 
+energy=   4.04218 
+energy=   4.65923 
+energy=   5.15985 
+energy=   5.84713 
+energy=   6.35702 
+energy=    6.6564 
+energy=   7.26575 
+] 
+! m= 0 ; q= ( 0 3 3  ) 
+[ 
+energy=  -7.61678 
+energy=  -7.36395 
+energy=  -7.11384 
+energy=  -7.07422 
+energy=  -6.49532 
+energy=    -6.331 
+energy=  -6.07558 
+energy=  -5.72037 
+energy=  -5.34666 
+energy=  -5.04169 
+energy=  -4.57509 
+energy=  -4.15039 
+energy=  -3.66876 
+energy=  -3.18997 
+energy=  -2.69659 
+energy=  -2.19993 
+energy=   -1.7055 
+energy=  -1.14529 
+energy= -0.624472 
+energy= -0.0870388 
+energy=  0.455822 
+energy=  0.951085 
+energy=   1.52336 
+energy=   2.01974 
+energy=   2.51695 
+energy=   2.90361 
+energy=   3.38512 
+energy=   3.84223 
+energy=   4.14313 
+energy=    4.4003 
+energy=   4.87735 
+energy=   5.12232 
+energy=   5.35648 
+energy=   5.56403 
+energy=   5.86936 
+energy=   6.37905 
+energy=     7.067 
+energy=    8.3205 
+] 

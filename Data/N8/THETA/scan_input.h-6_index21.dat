@@ -1,0 +1,15 @@
+! m= 0 ; q= ( 0 2 1  ) 
+[ 
+energy=         0 
+] 
+! m= 0 ; q= ( 0 1 3  ) 
+[ 
+energy=  -2.10345 
+energy=  -1.44828 
+energy=  -1.41379 
+energy=  -1.34483 
+energy= -0.0344828 
+energy=         0 
+energy= 0.0344828 
+energy=   2.10345 
+] 
